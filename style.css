@@ -16,3 +16,7 @@ header{position:sticky;top:0;z-index:10;background:#f6f5ef;gap:12px;padding-bloc
 @media(min-width:801px){.hero{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:clamp(24px,4vw,64px);align-items:center}.hero>.eyebrow,.hero>.muted,.hero>svg{grid-column:1/-1}.hero>.wordmark{grid-column:1;font-size:clamp(110px,19vw,260px)}.hero>.subtitle{grid-column:2;font-size:clamp(24px,3vw,40px);max-width:560px;margin:0;line-height:1.12}.hero>.muted{margin-top:20px}}
 
 @media(min-width:801px){.hero>.wordmark{grid-row:2/4;align-self:center}.hero>.subtitle{grid-row:2;align-self:end}.hero>.muted{grid-column:2;grid-row:3;align-self:start;margin-top:12px}.hero>svg{grid-row:4}}
+
+/* Center the header composition over the full-width symbol */
+@media(min-width:801px){.hero{grid-template-columns:minmax(0,1fr) max-content minmax(0,560px) minmax(0,1fr);column-gap:0}.hero>.wordmark{grid-column:2;margin-right:clamp(24px,4vw,64px)}.hero>.subtitle,.hero>.muted{grid-column:3}.hero>.eyebrow{text-align:center}.hero>.eyebrow,.hero>svg{grid-column:1/-1}.hero{grid-template-columns:1fr max-content minmax(0,min(36vw,560px)) 1fr}}
+@media(max-width:800px){.hero{text-align:center}.hero>.subtitle{margin-inline:auto}.hero>.wordmark{margin-left:0}}
