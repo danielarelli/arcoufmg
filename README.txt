@@ -1,0 +1,1 @@
+Abra index.html no navegador. Os textos bilíngues originais são apresentados em sequência. As imagens remotas dependem do Google Sites; verificar antes da migração. A programação 2027/1 é preliminar. Publicações em preparação.
