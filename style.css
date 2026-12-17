@@ -8,3 +8,6 @@ header{position:sticky;top:0;z-index:10;background:#f6f5ef;gap:12px;padding-bloc
 
 /* Event archive and outreach */
 .event-entry{padding:16px 0 22px;border-top:1px solid #aaa99e;margin-bottom:22px}.event-meta{font-size:11px;font-weight:700;letter-spacing:.10em;color:#9c3327;text-transform:uppercase}.event-entry h4{font-size:clamp(21px,3vw,28px);line-height:1.2;letter-spacing:-.035em;font-weight:600;margin:12px 0}.event-entry p{font-size:15px;max-width:65ch}.outreach-intro{max-width:75ch;padding-bottom:12px}.outreach-intro p:first-child{font-size:19px;line-height:1.5}
+
+/* Historical programmes and outreach courses */
+.course-archive{padding:8px 0 14px}.course-item{border-top:1px solid #bfbdb4;padding:20px 0}.course-item h4{font-size:clamp(20px,2.8vw,27px);font-weight:600;letter-spacing:-.03em;line-height:1.24;margin:10px 0}.course-item p{font-size:15px;max-width:65ch;margin:0}.reading-schedule{margin:16px 0 22px}.reading-schedule summary{font-size:15px}.program-list{margin:12px 0 18px}.program-list p{display:grid;grid-template-columns:minmax(130px,170px) minmax(0,1fr);gap:15px;border-top:1px solid #d4d3c9;padding:12px 0;margin:0;font-size:14px}.program-list strong{font-weight:600}@media(max-width:550px){.program-list p{grid-template-columns:1fr;gap:4px}}
