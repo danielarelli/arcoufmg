@@ -11,3 +11,6 @@ header{position:sticky;top:0;z-index:10;background:#f6f5ef;gap:12px;padding-bloc
 
 /* Historical programmes and outreach courses */
 .course-archive{padding:8px 0 14px}.course-item{border-top:1px solid #bfbdb4;padding:20px 0}.course-item h4{font-size:clamp(20px,2.8vw,27px);font-weight:600;letter-spacing:-.03em;line-height:1.24;margin:10px 0}.course-item p{font-size:15px;max-width:65ch;margin:0}.reading-schedule{margin:16px 0 22px}.reading-schedule summary{font-size:15px}.program-list{margin:12px 0 18px}.program-list p{display:grid;grid-template-columns:minmax(130px,170px) minmax(0,1fr);gap:15px;border-top:1px solid #d4d3c9;padding:12px 0;margin:0;font-size:14px}.program-list strong{font-weight:600}@media(max-width:550px){.program-list p{grid-template-columns:1fr;gap:4px}}
+
+/* Desktop header: wordmark and group name side by side */
+@media(min-width:801px){.hero{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:clamp(24px,4vw,64px);align-items:center}.hero>.eyebrow,.hero>.muted,.hero>svg{grid-column:1/-1}.hero>.wordmark{grid-column:1;font-size:clamp(110px,19vw,260px)}.hero>.subtitle{grid-column:2;font-size:clamp(24px,3vw,40px);max-width:560px;margin:0;line-height:1.12}.hero>.muted{margin-top:20px}}
